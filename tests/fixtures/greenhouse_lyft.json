@@ -1,0 +1,391 @@
+{
+ "meta": {
+  "total": 143
+ },
+ "jobs": [
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_optional",
+   "internal_job_id": 6540374002,
+   "location": {
+    "name": "San Francisco, CA"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8843341002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111215",
+   "title": "Applied Scientist Intern, PhD (Summer 2027)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-28T17:44:14-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;p&gt;The Lyft Rider Science team is seeking an Applied Scientist intern to develop next-generation user simulation methods using state of the art AI methods. The goal of this project is to develop and validate LLM-based Rider Agents that can serve as behavioral proxies for real riders, and study when agent simulations can provide reliable signal about rider responses to product interventions before online experimentation.&lt;/p&gt;\n&lt;p&gt;You will build agent-based simulation systems grounded in real rider context and behavioral data, evaluate their fidelity against observed rider behavior and historical experiments, and study where these simulations can accelerate product iteration and experimentation.&lt;/p&gt;\n&lt;p&gt;This role combines LLM engineering, agent-based modeling, machine learning, and causal inference with direct applications to real-world rider products. The expected outcome is to build a working Rider Agent simulation prototype, establish an evaluation framework for measuring simulation fidelity and validate the framework using historical rider experiments.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop LLM-based Rider Agents that represent heterogeneous rider contexts, preferences, histories, and behaviors&lt;/li&gt;\n&lt;li&gt;Build agent-based simulation environments for evaluating rider interactions with different product experiences and interventions&lt;/li&gt;\n&lt;li&gt;Build evaluation pipelines to assess realism, robustness, and mechanism plausibility of simulated behavior against human data or established theory&lt;/li&gt;\n&lt;li&gt;Analyze emergent behaviors and interaction dynamics in simulated populations under different user segment and marketplace conditions&lt;/li&gt;\n&lt;li&gt;Conduct experiments and ablation studies on agent behavior, interaction dynamics, and simulation validity&lt;/li&gt;\n&lt;li&gt;Apply the simulation framework to real Rider product problems and assess its usefulness for hypothesis generation, product iteration, and pre-experiment evaluation&lt;/li&gt;\n&lt;li&gt;Communicate technical findings and recommendations to science, engineering, and product partners&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a &lt;strong&gt;PhD degree&lt;/strong&gt; in Computer Science, Machine Learning, Artificial Intelligence, Data Science, or a related technical field, with a graduation date between &lt;strong&gt;December 2027 and Summer 2028 (required)&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Proficiency with Python and working in a production coding environment&lt;/li&gt;\n&lt;li&gt;Hands-on experience with large language models or agent-based systems&lt;/li&gt;\n&lt;li&gt;Strong foundation in machine learning and empirical model evaluation&lt;/li&gt;\n&lt;li&gt;Ability to independently develop prototypes and work through open-ended technical problems&lt;/li&gt;\n&lt;li&gt;Strong verbal and written communication skills, and ability to collaborate and communicate with others to solve a problem&lt;/li&gt;\n&lt;li&gt;Familiarity with A/B testing, causal inference, or experimental design&lt;/li&gt;\n&lt;li&gt;Bonus Points:\n&lt;ul&gt;\n&lt;li&gt;Experience building production level ML inference, simulation, or evaluation pipelines&lt;/li&gt;\n&lt;li&gt;Prior research experience with LLM agents, generative user simulation, or agent-based modeling&lt;/li&gt;\n&lt;li&gt;Background in computational social science or behavioral modeling&lt;/li&gt;\n&lt;li&gt;Experience evaluating AI systems against human behavioral data, qualitative studies, or controlled experiments&lt;/li&gt;\n&lt;li&gt;Familiarity with prompting, tool use, memory, planning, or coordination in LLM-based agents&lt;/li&gt;\n&lt;li&gt;Publication record in relevant venues such as NeurIPS, ICLR, AAAI, ICML or ACL/EMNLP&lt;/li&gt;\n&lt;li&gt;Interest in building simulation platforms that support hypothesis generation, intervention testing, or human-AI system design&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Great medical, dental, and vision insurance options&lt;/li&gt;\n&lt;li&gt;Mental health benefits&lt;/li&gt;\n&lt;li&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/li&gt;\n&lt;li&gt;401(k) plan to help save for your future&lt;/li&gt;\n&lt;li&gt;Subsidized commuter benefits&lt;/li&gt;\n&lt;li&gt;Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;The expected base pay range for this position in the San Francisco area is $64-$68/hour. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Total compensation is dependent on a variety of factors, including qualifications, experience, and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000998002,
+     "name": "San Francisco Office",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": 4031979002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_optional",
+   "internal_job_id": 6522127002,
+   "location": {
+    "name": "Toronto, Canada"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8802222002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111178",
+   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-28T17:33:25-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;div&gt;\n&lt;p&gt;We are seeking a motivated, technical student to join our Corporate FinTech team as a Business Systems Engineer Intern. This internship offers hands-on experience supporting the full suite of FinTech applications, modernizing finance and business operations through automation, integration, and AI. You&#39;ll work alongside finance, systems, and engineering partners across ERP, HCM, Procurement, Supply Chain, and FP&amp;amp;A to streamline processes, reduce manual work, and build scalable solutions for a public company.&lt;/p&gt;\n&lt;p&gt;Some things you&#39;ll gain and learn during this internship include:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Hands-on experience across enterprise FinTech applications, including Oracle ERP, Oracle HCM, and Workato&lt;/li&gt;\n&lt;li&gt;Practical exposure to applying AI and RPA to real finance and business problems&lt;/li&gt;\n&lt;li&gt;Exposure to corporate finance, HR, procurement, supply chain, and FP&amp;amp;A processes at a public company&lt;/li&gt;\n&lt;li&gt;Mentorship from experienced FinTech, automation, and technical professionals&lt;/li&gt;\n&lt;li&gt;Understanding of how system integration and automation drive finance transformation&lt;/li&gt;\n&lt;li&gt;Experience working with cross-functional stakeholders across Finance, HR, Procurement, IT, and Engineering&lt;/li&gt;\n&lt;li&gt;Professional development in agile methodologies and project management&lt;/li&gt;\n&lt;li&gt;Potential pathway to full-time opportunities within our growing FinTech organization&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Support FinTech applications and processes across Procurement, Supply Chain, and FP&amp;amp;A, including Oracle ERP, Oracle HCM, Jira, and Google Workspace&lt;/li&gt;\n&lt;li&gt;Design, build, and maintain automation workflows using Workato, Python, and related tools under the mentorship of senior team members&lt;/li&gt;\n&lt;li&gt;Identify manual, repetitive processes across finance and business operations and help translate them into automated, well-documented solutions&lt;/li&gt;\n&lt;li&gt;Write SQL queries to extract, transform, and validate data across source systems&lt;/li&gt;\n&lt;li&gt;Support data validation and reconciliation processes to ensure accuracy across integrations, reports, and applications&lt;/li&gt;\n&lt;li&gt;Explore and prototype AI-powered solutions using tools such as LangChain, Workato AI, and UiPath&lt;/li&gt;\n&lt;li&gt;Configure and maintain Jira automation rules to support intake, tracking, and delivery of FinTech projects&lt;/li&gt;\n&lt;li&gt;Assist in building reports and dashboards that give stakeholders visibility into financial and operational data&lt;/li&gt;\n&lt;li&gt;Participate in testing of new automations, integrations, configuration changes, and system updates&lt;/li&gt;\n&lt;li&gt;Learn to gather business requirements from stakeholders and translate them into functional technical solutions&lt;/li&gt;\n&lt;li&gt;Provide first-level end-user support and troubleshooting across FinTech applications and automated workflows&lt;/li&gt;\n&lt;li&gt;Participate in stakeholder meetings, process mapping sessions, and training&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a &lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;strong&gt;Bachelor&#39;s or Master&#39;s degree at a university in Canada (required)&lt;/strong&gt;&lt;/span&gt; in Computer Science, Data Engineering, Information Systems, Finance, or a related field,&amp;nbsp;&lt;span style=&quot;font-weight: 400;&quot;&gt;with a &lt;strong&gt;graduation date between December 2027 and Summer 2028 (required). &lt;/strong&gt;&lt;/span&gt;For any candidates who are master&#39;s students who worked between their bachelor&#39;s and master&#39;s programs: candidates should also have less than 2 years of relevant full-time work experience&lt;/li&gt;\n&lt;li&gt;Available during&amp;nbsp;&lt;strong&gt;Summer 2027 &lt;/strong&gt;for the internship in Toronto&lt;/li&gt;\n&lt;li&gt;Working knowledge of Python for scripting, data manipulation, or automation&lt;/li&gt;\n&lt;li&gt;Proficiency in SQL for querying and analyzing data&lt;/li&gt;\n&lt;li&gt;Experience with or strong interest in Workato or similar integration platforms&lt;/li&gt;\n&lt;li&gt;Proficiency with AI frameworks such as LangChain, Workato AI&lt;/li&gt;\n&lt;li&gt;Experience with automation tools such as Jira automation, Python scripting&lt;/li&gt;\n&lt;li&gt;Basic understanding of financial reporting&lt;/li&gt;\n&lt;li&gt;Proficiency in Excel and Google Workspace&lt;/li&gt;\n&lt;li&gt;Strong analytical and problem-solving abilities with attention to detail&lt;/li&gt;\n&lt;li&gt;Excellent communication skills and ability to explain technical concepts to non-technical partners&lt;/li&gt;\n&lt;li&gt;Self-motivated with the ability to learn quickly in a fast-paced environment&lt;/li&gt;\n&lt;li&gt;Nice to Haves:\n&lt;ul&gt;\n&lt;li&gt;Familiarity with Procurement, Supply Chain, or FP&amp;amp;A processes&lt;/li&gt;\n&lt;li&gt;Experience with business intelligence tools and building reports or dashboards&lt;/li&gt;\n&lt;li&gt;Exposure to data engineering concepts such as data pipelines, data modeling, or ETL&lt;/li&gt;\n&lt;li&gt;Prior internship or project experience in automation, data analysis, or business systems&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Mental health benefits&lt;/li&gt;\n&lt;li&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/li&gt;\n&lt;li&gt;Subsidized commuter benefits and Lyft ride credits&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&amp;nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. &lt;/em&gt;&lt;em&gt;This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. &lt;/em&gt;&lt;em&gt;Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. &lt;/em&gt;&lt;em&gt;#Hybrid&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;The expected base pay range for this position in the Toronto area is CAD $40 - CAD $43 per hour. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;&lt;em&gt;&lt;span class=&quot;s1&quot;&gt;Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;&lt;em&gt;&lt;span class=&quot;s1&quot;&gt;This is a new position.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4080790002,
+     "name": "Toronto Coworking",
+     "location": "Toronto, Ontario, Canada",
+     "child_ids": [],
+     "parent_id": 4038336002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 6529035002,
+   "location": {
+    "name": "Toronto, Canada"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8817900002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111198",
+   "title": "Content Design Intern (Summer 2027)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-24T15:18:38-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;p&gt;Content Systems is the heart of Lyft&#39;s language ecosystem. The team is made up of two distinct disciplines, Content Design and Learning Experience Design, who create and own language across Lyft&#39;s in-app experiences that help customers succeed on the Lyft platform.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We&#39;re looking for a Content Design intern to join our team for the summer.&lt;/strong&gt; This role will both help design and build our internal content system (think information architecture), and embed in a rotation of design teams as a content design/learning design partner in building products across the Lyft community. Of course, you won\u2019t be alone. You&#39;ll work with designers, researchers, marketers, and product managers day in and day out to develop experiences that reach and resonate with riders.&lt;/p&gt;\n&lt;p&gt;This internship will take place in our &lt;strong&gt;Toronto office&lt;/strong&gt; during &lt;strong&gt;Summer 2027&lt;/strong&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;h1&gt;&lt;strong&gt;What we&#39;re looking for&lt;/strong&gt;&lt;/h1&gt;\n&lt;h1&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li&gt;Support our content system by establishing and translating information architecture to help manage content across Lyft&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Help teams reconsider existing systems and processes (eg publishing workflows) to align to the new information architecture&lt;/li&gt;\n&lt;li&gt;Support product strategy and vision through content, working on projects as a content designer and learning experience designer&lt;/li&gt;\n&lt;li&gt;Translate complicated concepts into clear in-product copy (UI, notifications, errors, and more) and learning materials&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate with designers, visual content creators, researchers, engineers, marketers, data science, product managers, and other stakeholders across tech and ops&lt;/li&gt;\n&lt;li&gt;The ability to translate concepts across the UI, learning center, and knowledge base into connected content objects&lt;/li&gt;\n&lt;li&gt;Manage multiple projects and competing priorities&lt;/li&gt;\n&lt;li&gt;Maintain, evolve and champion&amp;nbsp; the Lyft brand voice and style&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;strong&gt;Skills:&lt;/strong&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li&gt;Excellent writing skills; ability to demonstrate this in the UX writing, information architecture, or education design space preferred&lt;/li&gt;\n&lt;li&gt;A systems mind that considers the holistic information experience&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Ability to understand and discuss strategy, metrics, and results&lt;/li&gt;\n&lt;li&gt;A collaborative, proactive mindset&lt;/li&gt;\n&lt;li&gt;Nice to haves:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience with design tools (Figma)&lt;/li&gt;\n&lt;li&gt;Experience with content management systems (Ditto, Contentful, etc)&lt;/li&gt;\n&lt;li&gt;Knowledge of accessibility best practices&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a &lt;strong&gt;Bachelors&lt;/strong&gt;, &lt;strong&gt;Masters &lt;/strong&gt;or &lt;strong&gt;PhD&lt;/strong&gt; degree in a writing or UX-adjacent field like English, Journalism, User Experience, Design, Education, Sociology, Psychology or Creative Writing from a &lt;strong&gt;university in Canada&lt;/strong&gt;, with a graduation date between &lt;strong&gt;December 2027 and Summer 2028 (required)&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Available during &lt;strong&gt;Summer 2027 &lt;/strong&gt;for an internship in &lt;strong&gt;Toronto&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Required: A portfolio must be submitted with your application and should include at least 3 samples/case studies demonstrating one more of the following: UX writing, information architecture, education design.&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;*Note: &lt;/strong&gt;Great candidates might not have a traditional background or strong experience in this field. That&#39;s expected, and we encourage those with the &lt;strong&gt;skills&lt;/strong&gt; above to apply even if you&#39;re thinking &quot;I&#39;m not sure this is me&quot;&lt;/p&gt;\n&lt;h1&gt;&lt;strong&gt;What you&#39;ll get from Content Systems&lt;/strong&gt;&lt;/h1&gt;\n&lt;h1&gt;&lt;strong&gt;Working with us:&lt;/strong&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li&gt;Guided mentorship from tenured content designers and learning experience designers&lt;/li&gt;\n&lt;li&gt;Hands-on experience designing products with a full-stack tech team&lt;/li&gt;\n&lt;li&gt;Discovering how to do more with more \u2014 we&#39;re focused on how AI can support us, not replace us&lt;/li&gt;\n&lt;li&gt;Learn to solve product problems from the lens of content design and learning design&lt;/li&gt;\n&lt;li&gt;Good humored, well-intentioned practitioners with over a century of combined content experience (yes, really)&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li&gt;Mental health benefits&lt;/li&gt;\n&lt;li&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/li&gt;\n&lt;li&gt;Subsidized commuter benefits and Lyft ride credits&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&amp;nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;The expected base pay range for this position in the Toronto area is CAD $40 - CAD $46 per hour.&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;This is a new position.&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4139788002,
+     "name": "Toronto Office",
+     "location": "Toronto, Canada, Toronto",
+     "child_ids": [],
+     "parent_id": 4038198002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_optional",
+   "internal_job_id": 6519885002,
+   "location": {
+    "name": "Toronto, Canada"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8797376002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111173",
+   "title": "Data Engineer Intern (Summer 2027)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-11T12:48:58-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;p&gt;Interns work side-by-side with top engineers in the industry while having autonomy from the get-go. They contribute to user-facing products and are able to see their work go live quickly. Lyft fosters a collaborative environment in the office, so there&#39;s always a sharp mind eager to hear about your next idea. So what&#39;s yours?&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Own your project, while checking in with other team members throughout the day with questions and updates&lt;/li&gt;\n&lt;li&gt;You leave the code in a better state than when you found it (progressive refactor)&lt;/li&gt;\n&lt;li&gt;You value reliability, ensured by testing&lt;/li&gt;\n&lt;li&gt;Participate in code reviews to ensure code quality and distribute knowledge&lt;/li&gt;\n&lt;li&gt;Continuous integration and deployment&lt;/li&gt;\n&lt;li&gt;Go home knowing that your work today is meaningfully improving the lives of every Lyft driver and every Lyft passenger!&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a &lt;strong&gt;Bachelor&#39;s&lt;/strong&gt; or &lt;strong&gt;Master&#39;s&lt;/strong&gt; degree in Computer Science, Data Science or related major&lt;strong&gt; &lt;/strong&gt;from a&lt;strong&gt; &lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;strong&gt;university &lt;span style=&quot;text-decoration: underline;&quot;&gt;in Canada&lt;/span&gt; (required)&lt;/strong&gt;, &lt;/span&gt;&lt;/strong&gt;with a&lt;strong&gt; graduation date between December 2027 &lt;/strong&gt;and&lt;strong&gt; Summer 2028 (required)&lt;/strong&gt;. For any candidates who are master&#39;s students who worked between their bachelor&#39;s and master&#39;s programs: candidates should also have less than 2 years of relevant full-time work experience&lt;/li&gt;\n&lt;li&gt;Available during &lt;strong&gt;Summer 2027&lt;/strong&gt;&amp;nbsp;for an internship in &lt;strong&gt;Toronto&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Strong knowledge of CS fundamentals&lt;/li&gt;\n&lt;li&gt;Knowledge of SQL and data modeling fundamentals&lt;/li&gt;\n&lt;li&gt;Experience working with databases&lt;/li&gt;\n&lt;li&gt;Excellent communication skills&lt;/li&gt;\n&lt;li&gt;Interest in solving large scale data problems in a real world scenario&lt;/li&gt;\n&lt;li&gt;Passion for community, sustainability, and/or transportation&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Mental health benefits&lt;/li&gt;\n&lt;li&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/li&gt;\n&lt;li&gt;Subsidized commuter benefits and Lyft ride credits&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&amp;nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;The expected base pay range for this position in the Toronto area is CAD $40 - CAD $45 per hour. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;&lt;em&gt;&lt;span class=&quot;s1&quot;&gt;Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;&lt;em&gt;&lt;span class=&quot;s1&quot;&gt;This is a new position.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4139788002,
+     "name": "Toronto Office",
+     "location": "Toronto, Canada, Toronto",
+     "child_ids": [],
+     "parent_id": 4038198002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_optional",
+   "internal_job_id": 6507752002,
+   "location": {
+    "name": "New York, NY"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8796124002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111133",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-11T12:47:07-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Lyft\u2019s Data Science Team builds mathematical models underpinning the platform\u2019s core services. Compared to other technology companies of a similar size, the set of problems that we tackle is incredibly diverse. They cut across optimization, prediction, modeling, inference, transportation, and mapping. We&#39;re looking for &lt;span style=&quot;text-decoration: underline;&quot;&gt;Masters or PhD students&lt;/span&gt; who are passionate about solving mathematical problems with data and are excited about working in a fast-paced, innovative and collegial environment.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We are hiring for a variety of Data Science interns, focusing on the following specialties:&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Optimization: &lt;/strong&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Construct and fit statistical or optimization models that facilitate automated decision making in the app.&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Machine Learning:&amp;nbsp;&lt;/strong&gt;Design, build, tune, and deploy machine learning models with a special emphasis on feature engineering and deployment.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Inference:&amp;nbsp;&lt;/strong&gt;Design and analyze tests in our dynamic marketplace, estimating statistical and ML models to enable better decisions, and developing and evaluating algorithmic policies in our pricing, dispatch, and incentives systems.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will report into a Science Manager.&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Partner with Engineers, Product Managers, and other cross-functional partners to frame problems, both mathematically and within the business context&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Perform exploratory data analysis to gain a deeper understanding of the problem&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write production modeling code; collaborate with software engineers to implement algorithms in production&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Design and run both simulated and live traffic experiments&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Analyze experimental and observational data; communicate findings including working with partner teams and presentations; facilitate launch decisions&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Currently pursuing a Masters or PhD degree&lt;/strong&gt; in mathematical sciences (&lt;strong&gt;Operations Research, Computer Science, Statistics&lt;/strong&gt;, Applied Mathematics, Theoretical Physics, Behavioral Science, Electrical Engineering, etc.), Economics (Microeconomics Theory, Econometrics etc.), Data Engineering; or a related field; with &lt;strong&gt;a graduation date between December 2027 and June 2028 (required)&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Available during&amp;nbsp;&lt;strong&gt;Summer 2027 &lt;/strong&gt;for an internship in &lt;strong&gt;New York City&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Experience coding in &lt;strong&gt;Python (required) &lt;/strong&gt;or SQL, R; standard data science libraries (NumPy, Scikit-learn, PyTorch, TensorFlow, Keras); and ML Tools &amp;amp; Libraries (NumPy, SpaCy, NLTK, Scikit-learn, TensorFlow, Keras)&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Experimental design and analysis&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Exploratory data analysis&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Expertise in one of these specialties: optimization and mathematical modeling, machine learning fundamentals, or probabilistic and statistical modeling&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Bonus points: Experience in marketplace design, ridesharing, studying two-sided marketplaces, and/or transportation&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 class=&quot;p1&quot;&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Great medical, dental, and vision insurance options&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mental health benefits&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;401(k) plan to help save for your future&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Pre-tax commuter benefits&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. #Hybrid&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;The expected base pay range for this position in the New York City area is $58-$62/hour USD, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000998002,
+     "name": "San Francisco Office",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": 4031979002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_optional",
+   "internal_job_id": 6507752002,
+   "location": {
+    "name": "San Francisco, CA"
+   },
+   "metadata": [
+    {
+     "id": 4345907002,
+     "name": "Career Site Category",
+     "value": "University",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8767723002,
+   "updated_at": "2026-11-10T10:52:40-05:00",
+   "requisition_id": "111133",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company_name": "Lyft",
+   "first_published": "2026-09-11T12:47:05-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Lyft\u2019s Data Science Team builds mathematical models underpinning the platform\u2019s core services. Compared to other technology companies of a similar size, the set of problems that we tackle is incredibly diverse. They cut across optimization, prediction, modeling, inference, transportation, and mapping. We&#39;re looking for &lt;span style=&quot;text-decoration: underline;&quot;&gt;Masters or PhD students&lt;/span&gt; who are passionate about solving mathematical problems with data and are excited about working in a fast-paced, innovative and collegial environment.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We are hiring for a variety of Data Science interns, focusing on the following specialties:&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Optimization: &lt;/strong&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Construct and fit statistical or optimization models that facilitate automated decision making in the app.&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Machine Learning:&amp;nbsp;&lt;/strong&gt;Design, build, tune, and deploy machine learning models with a special emphasis on feature engineering and deployment.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Inference:&amp;nbsp;&lt;/strong&gt;Design and analyze tests in our dynamic marketplace, estimating statistical and ML models to enable better decisions, and developing and evaluating algorithmic policies in our pricing, dispatch, and incentives systems.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will report into a Science Manager.&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Partner with Engineers, Product Managers, and other cross-functional partners to frame problems, both mathematically and within the business context&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Perform exploratory data analysis to gain a deeper understanding of the problem&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write production modeling code; collaborate with software engineers to implement algorithms in production&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Design and run both simulated and live traffic experiments&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Analyze experimental and observational data; communicate findings including working with partner teams and presentations; facilitate launch decisions&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Currently pursuing a Masters or PhD degree&lt;/strong&gt; in mathematical sciences (&lt;strong&gt;Operations Research, Computer Science, Statistics&lt;/strong&gt;, Applied Mathematics, Theoretical Physics, Behavioral Science, Electrical Engineering, etc.), Economics (Microeconomics Theory, Econometrics etc.), Data Engineering; or a related field; with &lt;strong&gt;a graduation date between December 2027 and June 2028 (required)&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Available during&amp;nbsp;&lt;strong&gt;Summer 2027 &lt;/strong&gt;for an internship in &lt;strong&gt;San Francisco&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Experience coding in &lt;strong&gt;Python (required) &lt;/strong&gt;or SQL, R; standard data science libraries (NumPy, Scikit-learn, PyTorch, TensorFlow, Keras); and ML Tools &amp;amp; Libraries (NumPy, SpaCy, NLTK, Scikit-learn, TensorFlow, Keras)&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Experimental design and analysis&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Exploratory data analysis&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Expertise in one of these specialties: optimization and mathematical modeling, machine learning fundamentals, or probabilistic and statistical modeling&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Bonus points: Experience in marketplace design, ridesharing, studying two-sided marketplaces, and/or transportation&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 class=&quot;p1&quot;&gt;&lt;strong&gt;Benefits:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Great medical, dental, and vision insurance options&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mental health benefits&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;In addition to holidays, interns receive 2 days paid time off and 3 days sick time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;401(k) plan to help save for your future&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Pre-tax commuter benefits&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. #Hybrid&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;The expected base pay range for this position in the San Francisco area is $58-$62/hour USD, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&lt;/em&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4003537002,
+     "name": "Early Talent",
+     "child_ids": [
+      4081668002,
+      4038876002,
+      4037433002,
+      4055195002,
+      4037437002,
+      4038882002,
+      4038881002,
+      4037603002
+     ],
+     "parent_id": 4042810002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000998002,
+     "name": "San Francisco Office",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": 4031979002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ]
+}

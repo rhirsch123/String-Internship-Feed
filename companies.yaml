@@ -1,0 +1,24 @@
+# One entry per company. `source` selects the adapter in src/sources/.
+# `slug` is the board id; Workday also needs host, tenant and site.
+companies:
+  - name: Lyft
+    source: greenhouse
+    slug: lyft
+  - name: Palantir
+    source: lever
+    slug: palantir
+  - name: Notion
+    source: ashby
+    slug: notion
+  - name: Ramp
+    source: ashby
+    slug: ramp
+  - name: NVIDIA
+    source: workday
+    host: nvidia.wd5.myworkdayjobs.com
+    tenant: nvidia
+    site: NVIDIAExternalCareerSite
+    # Server-side facet "Job Type = Intern (Fixed Term)"
+    facets:
+      workerSubType: ["0c40f6bd1d8f10adf6dae42e46d44a17"]
+    search_text: software

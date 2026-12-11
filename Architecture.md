@@ -1,0 +1,37 @@
+# Architecture
+
+Status: Plan steps 0-2 done (recon, scaffold, fetch client). Source adapters, filter, normaliser, extractor and CLI are planned, not yet implemented.
+
+## Stack
+- Python 3.12, `requests`, `pyyaml`, `anthropic` (extraction LLM), `pytest`.
+- No frontend yet. `output/openings.json` is the single source of truth, so a UI can read it later.
+
+## Data flow
+`companies.yaml` -> source adapter (`src/sources/`) -> intern filter -> normaliser -> extractor -> `output/openings.json` + CLI table.
+
+## String Web Access (confirmed in recon)
+- Every careers-site request goes through `POST https://request.usestring.ai/v1/fetch` with `Authorization: Bearer $STRING_API_KEY`.
+- Body: `{"url": ...}`; for POSTs also `method`, `body`, `headers`.
+- Default `format: json` returns `{statusCode, headers, data, finalUrl}`. `data` is already parsed JSON for API endpoints, and the destination's status is in `statusCode`.
+- Rate limit is 15 req/s on the Free/Starter rate. A `429` carries `Retry-After-Ms`. Billing type is reported in `x-billed-request-type`.
+
+## Fetch client (`src/fetcher.py`)
+- `Fetcher(api_key=None, max_requests=150, cache_dir="cache")`; the key defaults to `STRING_API_KEY`.
+- `fetch(url, method="GET", body=None, headers=None)` returns the destination's parsed `data`. Adapters never call `requests` directly.
+- Cache: one JSON file per request in `cache/`, keyed by a hash of the String payload (url, method, body, headers). A hit costs no request and does not count toward the cap. Failures are never cached.
+- Cap: `requests_made` counts every HTTP call to String, retries included. Exceeding `max_requests` raises `RequestCapExceeded` before anything is sent.
+- Retry: up to 3 retries on 429, 500, 502, 503, 504 and network errors. It waits `Retry-After-Ms` when given, otherwise exponential backoff with jitter. The destination's `statusCode` inside the envelope is checked too, so a target 503 retries and a target 404 raises `FetchError` immediately. 401, 402 and 403 are not retried.
+- No client-side rate limiter. Requests run sequentially, well under the 15 req/s limit.
+
+## Sources
+| Company | Adapter | Endpoint | Requests per run |
+|---|---|---|---|
+| Lyft | greenhouse | `boards-api.greenhouse.io/v1/boards/lyft/jobs?content=true` | 1 |
+| Palantir | lever | `api.lever.co/v0/postings/palantir?mode=json` | 1 |
+| Notion, Ramp | ashby | `api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true` | 1 each |
+| NVIDIA | workday | `{host}/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs` (POST, 20 per page, server-side intern facet) + one detail GET per posting | about 8 list + one detail per posting |
+
+## Decisions
+- Greenhouse, Lever and Ashby return every posting with its description in one call, which keeps the 150-request budget.
+- Workday is the non-hosted-board source and is filtered server-side by the "Intern (Fixed Term)" facet to avoid needless detail calls.
+- Fixtures in `tests/fixtures/` come from live String calls, so tests stay offline and free.
