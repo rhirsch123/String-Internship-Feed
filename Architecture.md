@@ -1,6 +1,6 @@
 # Architecture
 
-Status: Plan steps 0-2 done (recon, scaffold, fetch client). Source adapters, filter, normaliser, extractor and CLI are planned, not yet implemented.
+Status: Plan steps 0-3 done (recon, scaffold, fetch client, source adapters). Filter, normaliser, extractor and CLI are planned, not yet implemented.
 
 ## Stack
 - Python 3.12, `requests`, `pyyaml`, `anthropic` (extraction LLM), `pytest`.
@@ -22,6 +22,14 @@ Status: Plan steps 0-2 done (recon, scaffold, fetch client). Source adapters, fi
 - Cap: `requests_made` counts every HTTP call to String, retries included. Exceeding `max_requests` raises `RequestCapExceeded` before anything is sent.
 - Retry: up to 3 retries on 429, 500, 502, 503, 504 and network errors. It waits `Retry-After-Ms` when given, otherwise exponential backoff with jitter. The destination's `statusCode` inside the envelope is checked too, so a target 503 retries and a target 404 raises `FetchError` immediately. 401, 402 and 403 are not retried.
 - No client-side rate limiter. Requests run sequentially, well under the 15 req/s limit.
+
+## Source adapters (`src/sources/`)
+- `fetch_company(company, fetcher, keep=None) -> SourceResult` dispatches on the company's `source` through the `ADAPTERS` dict. A new platform is one module plus one dict entry; a new company is a `companies.yaml` entry.
+- Common shape: `Posting(company, source_job_id, title, location, date_posted, apply_url, description, employment_type, workplace_type, raw)`. `raw` keeps the original record (e.g. Ashby `compensation`) for later steps. `SourceResult(postings, reported_total, errors)`.
+- `reported_total` is the site's own count (Greenhouse `meta.total`, Workday first-page `total`), or `None` for Lever and Ashby, which do not report one. `errors` lists postings skipped because their fetch failed or the list entry was malformed. Step 7 compares these to warn on mismatches.
+- Adapters do no filtering or cleanup beyond what the source needs (Greenhouse content is HTML-unescaped). Intern filtering is step 4 and text/location cleanup is step 5.
+- Workday: paginates 20 per page until `total` is reached (the API reports `total` only on offset 0). `keep(title)` skips the detail call for unwanted titles. A failed detail call is recorded in `errors` and the rest continue, but `RequestCapExceeded` propagates.
+- `date_posted`: Greenhouse `first_published` (not `updated_at`), Lever `createdAt`, Ashby `publishedAt`, Workday `startDate` (the list only gives "Posted N Days Ago").
 
 ## Sources
 | Company | Adapter | Endpoint | Requests per run |

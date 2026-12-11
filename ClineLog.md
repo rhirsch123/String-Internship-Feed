@@ -21,4 +21,13 @@ Ambiguities resolved independently.
 | Client-side rate limiting | Not built | Sequential calls stay far below 15 req/s, and a 429 is handled by retry. Add one if the pipeline is parallelised. |
 | Keyless String access | Not used. A key is required, and a missing one raises `FetchError` | The Plan's request cap and billing assume the project key |
 | `.env.example` holds what look like real keys | Left unchanged and flagged to the user | Editing it is outside step 2, and the user may have put them there on purpose. This contradicts the "blank placeholder" entry above. |
+| Which Greenhouse date is "date posted" | `first_published`, not `updated_at` | It is the real publish date, which improves on the gap the Plan expected. Verified in the fixture (2026-09-28 vs 2026-11-10). |
+| Workday has no absolute posting date in the list | Use the detail's `startDate`, which matched "Posted N Days Ago" in the fixture | It is the only machine-readable date. The assumption is unverified against a long-lived posting. |
+| Workday list entry with no `title` or `externalPath` | Skip it and record it in `SourceResult.errors` | Seen live (offset 80, one entry with only `bulletFields`). There is no detail URL, so it can't be fetched. NVIDIA therefore yields at most 142 of its reported 143. |
+| Workday `total` is 0 on pages after the first | Capture `total` at offset 0 only and stop when a page is short or `offset >= total` | Observed live. Trusting later pages would have ended pagination too early. |
+| Multiple locations in one posting | Joined with `; `, de-duplicated (Lever `allLocations`, Ashby `secondaryLocations`) | Keeps one record per posting. Splitting into records is left to step 5 if needed. |
+| Ashby postings with `isListed: false` | Dropped | They are not publicly visible, so they are not openings. |
+| Leading whitespace in titles (e.g. Ramp " Software Engineer, Security") | Adapters keep raw titles | Cleanup belongs to the step 5 normaliser. |
+| Greenhouse `absolute_url` points to a careerpuck.com redirect, not greenhouse.io | Use it as `apply_url` as served | It is the board's own canonical link. |
+| Secret in `.clinerules` (line 57) | Not committed. Flagged to the user | I did not edit the user's rules file, and the key is also in the ignored `.env`. |
 | Keyword filter matches "Internal"/"International" | The filter (step 4) must use word boundaries, e.g. `\bintern(ship)?s?\b` | Found during recon. A bare substring match gave false positives. |
