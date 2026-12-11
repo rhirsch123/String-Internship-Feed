@@ -31,3 +31,11 @@ Ambiguities resolved independently.
 | Greenhouse `absolute_url` points to a careerpuck.com redirect, not greenhouse.io | Use it as `apply_url` as served | It is the board's own canonical link. |
 | Secret in `.clinerules` (line 57) | Not committed. Flagged to the user | I did not edit the user's rules file, and the key is also in the ignored `.env`. |
 | Keyword filter matches "Internal"/"International" | The filter (step 4) must use word boundaries, e.g. `\bintern(ship)?s?\b` | Found during recon. A bare substring match gave false positives. |
+| Which model for term/season | `claude-haiku-4-5` via tool-use with a JSON schema; prices hard-coded in `extract.py` | Cheapest suitable model. The price constants may drift, so update them if pricing changes. |
+| Run without `ANTHROPIC_API_KEY` | Run anyway with regex-only extraction and print a warning | The key was blank in `.env`, and the pipeline should still produce a feed. The LLM path is covered by mocked tests only and was not run live. |
+| Which fields use the LLM | Only `term` and `season`, and only when regex finds no season-year in the title or text | Pay and work mode come reliably from structured data or regex. The model is only needed for phrasing like "12 weeks", which keeps cost near zero. |
+| Pay from Ashby vs text | Ashby's `compensation.summaryComponents` Salary entry wins over text regex | Structured data is more reliable than parsing prose. |
+| Work mode when text names several modes | `null` | "Hybrid or remote" does not state one mode, and a guess would break the null rule. |
+| Non-software titles | Dropped by a title blocklist (marketing, product management, MBA, sales, strategy, ...) after an engineering keyword check | Cheap and explainable. Some edge titles will be misjudged, and the README says so. |
+| Category for generic titles | `other` (e.g. "Software Engineer Intern") | The title states no specialty. The Plan's model fallback for category is not built, to keep this bare-bones. |
+

@@ -1,6 +1,12 @@
 # Architecture
 
-Status: Plan steps 0-3 done (recon, scaffold, fetch client, source adapters). Filter, normaliser, extractor and CLI are planned, not yet implemented.
+Status: Plan steps 0-7 done; the pipeline runs end to end (`python -m src.main`). Steps 8-10 (diff, eval, stretch fields) are not built.
+
+## Pipeline modules
+- `src/filter.py`: `is_intern(title, employment_type, description)` implements the intern rule with word-boundary regexes. `category(title)` returns the category, or `None` for non-software titles. It is also the `keep` pre-filter passed to Workday, so detail calls are skipped for unwanted titles.
+- `src/normalize.py`: `normalize(posting)` returns the base record (company, role, location, date, url, id) and plain text from the HTML description.
+- `src/extract.py`: `Extractor.extract` fills category, term, season, pay and work mode. Pay comes from Ashby's structured compensation, else regex. Work mode comes from the source label, then the location, then an unambiguous text mention. Term and season come from a regex on "Summer 2027"-style text. Only when regex finds no term does it make one `claude-haiku-4-5` tool-use call, whose answer is cached by content hash. Each model value needs evidence found verbatim in the text. Cost is tracked and the call is skipped past the budget.
+- `src/main.py`: loads `.env`, runs fetch -> filter -> normalise -> extract per company, de-duplicates by company + source id, writes `output/openings.json` and prints the summary. A failed company is reported as a warning and the run continues. `RequestCapExceeded` stops the run but still writes what was collected.
 
 ## Stack
 - Python 3.12, `requests`, `pyyaml`, `anthropic` (extraction LLM), `pytest`.
